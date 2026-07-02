@@ -1,0 +1,101 @@
+candidate_id,rank,score,reasoning
+CAND_0079387,1,0.8499,AI Engineer at Microsoft; 7 verified AI/ML skill groups matched; partial career-narrative alignment | 6.9 yrs exp. immediately available (30d notice)
+CAND_0055905,2,0.8414,Senior Machine Learning Engineer at Flipkart; 7 verified AI/ML skill groups matched; partial career-narrative alignment | 8.1 yrs exp. immediately available (30d notice)
+CAND_0016163,3,0.8410,Applied ML Engineer at Dream11; 7 verified AI/ML skill groups matched; 6.7 yrs (ideal 6–8y band) | 6.7 yrs exp. long notice period (120d)
+CAND_0052682,4,0.8346,NLP Engineer at Aganitha; 7 verified AI/ML skill groups matched; 6.6 yrs (ideal 6–8y band) | 6.6 yrs exp. immediately available (30d notice)
+CAND_0018499,5,0.8343,Senior Machine Learning Engineer at Zomato; 7 verified AI/ML skill groups matched; 7.2 yrs (ideal 6–8y band) | 7.2 yrs exp. immediately available (15d notice)
+CAND_0071974,6,0.8323,Senior AI Engineer at Netflix; 7 verified AI/ML skill groups matched; 7.8 yrs (ideal 6–8y band) | 7.8 yrs exp
+CAND_0096142,7,0.8169,Applied ML Engineer at upGrad; 7 verified AI/ML skill groups matched; 5.0 yrs (ideal 6–8y band) | 5.0 yrs exp. long notice period (120d)
+CAND_0011687,8,0.8130,Senior NLP Engineer at Niramai; 7 verified AI/ML skill groups matched; 7.8 yrs (ideal 6–8y band) | 7.8 yrs exp. immediately available (15d notice)
+CAND_0027691,9,0.8100,NLP Engineer at Haptik; 7 verified AI/ML skill groups matched; 6.5 yrs (ideal 6–8y band) | 6.5 yrs exp. immediately available (15d notice)
+CAND_0083879,10,0.8062,Machine Learning Engineer at Ola; 6 verified AI/ML skill groups matched; 7.1 yrs (ideal 6–8y band) | 7.1 yrs exp. immediately available (30d notice)
+CAND_0050454,11,0.8023,AI Engineer at Rephrase.ai; 6 verified AI/ML skill groups matched; 6.8 yrs (ideal 6–8y band) | 6.8 yrs exp. immediately available (30d notice)
+CAND_0069905,12,0.8023,Applied ML Engineer at Sarvam AI; 7 verified AI/ML skill groups matched; 6.6 yrs (ideal 6–8y band) | 6.6 yrs exp
+CAND_0039383,13,0.8002,Applied ML Engineer at Meesho; 6 verified AI/ML skill groups matched; 7.1 yrs (ideal 6–8y band) | 7.1 yrs exp
+CAND_0005260,14,0.7905,Senior NLP Engineer at Netflix; 8 verified AI/ML skill groups matched; 5.2 yrs (ideal 6–8y band) | 5.2 yrs exp
+CAND_0078002,15,0.7866,Machine Learning Engineer at Meta; 7 verified AI/ML skill groups matched; 6.3 yrs (ideal 6–8y band) | 6.3 yrs exp
+CAND_0086022,16,0.7851,Senior Applied Scientist at Sarvam AI; 9 verified AI/ML skill groups matched; 5.3 yrs (ideal 6–8y band) | 5.3 yrs exp. immediately available (0d notice)
+CAND_0046353,17,0.7826,ML Engineer at Razorpay; 6 verified AI/ML skill groups matched; 6.4 yrs (ideal 6–8y band) | 6.4 yrs exp. long notice period (120d)
+CAND_0076482,18,0.7813,ML Engineer at Flipkart; 7 verified AI/ML skill groups matched; 6.6 yrs (ideal 6–8y band) | 6.6 yrs exp
+CAND_0053591,19,0.7811,AI Engineer at Ola; 5 verified AI/ML skill groups matched; 5.3 yrs (ideal 6–8y band) | 5.3 yrs exp
+CAND_0008425,20,0.7807,Senior NLP Engineer at Ola; 7 verified AI/ML skill groups matched; partial career-narrative alignment | 7.8 yrs exp
+CAND_0081846,21,0.7797,Lead AI Engineer at Razorpay; 5 verified AI/ML skill groups matched; partial career-narrative alignment | 6.7 yrs exp. immediately available (30d notice)
+CAND_0088025,22,0.7792,Staff Machine Learning Engineer at Yellow.ai; 8 verified AI/ML skill groups matched; 8.6 yrs (ideal 6–8y band) | 8.6 yrs exp
+CAND_0046525,23,0.7765,Senior Machine Learning Engineer at Genpact AI; 5 verified AI/ML skill groups matched; 6.1 yrs (ideal 6–8y band) | 6.1 yrs exp
+CAND_0002025,24,0.7743,Senior AI Engineer at Apple; 6 verified AI/ML skill groups matched; 5.9 yrs (ideal 6–8y band) | 5.9 yrs exp. immediately available (30d notice)
+CAND_0046064,25,0.7731,Senior NLP Engineer at Salesforce; 5 verified AI/ML skill groups matched; partial career-narrative alignment | 8.9 yrs exp. immediately available (30d notice)
+CAND_0006418,26,0.7726,Machine Learning Engineer at Verloop.io; 7 verified AI/ML skill groups matched; 5.7 yrs (ideal 6–8y band) | 5.7 yrs exp
+CAND_0049540,27,0.7725,ML Engineer at Saarthi.ai; 7 verified AI/ML skill groups matched; 6.8 yrs (ideal 6–8y band) | 6.8 yrs exp
+CAND_0005649,28,0.7723,Adjacent ML role: Senior Data Scientist; 6 verified AI/ML skill groups matched; partial career-narrative alignment | 7.4 yrs exp
+CAND_0098846,29,0.7713,AI Engineer at upGrad; 7 verified AI/ML skill groups matched; 7.6 yrs (ideal 6–8y band) | 7.6 yrs exp
+CAND_0027801,30,0.7702,NLP Engineer at InMobi; 6 verified AI/ML skill groups matched; 7.4 yrs (ideal 6–8y band) | 7.4 yrs exp. long notice period (120d)
+CAND_0010603,31,0.7670,ML Engineer at BYJU'S; 5 verified AI/ML skill groups matched; 5.3 yrs (ideal 6–8y band) | 5.3 yrs exp
+CAND_0065430,32,0.7640,ML Engineer at Mad Street Den; 6 verified AI/ML skill groups matched; recruiter response rate 71% | 4.4 yrs exp
+CAND_0081053,33,0.7624,NLP Engineer at Glance; 5 verified AI/ML skill groups matched; partial career-narrative alignment | 5.4 yrs exp
+CAND_0050876,34,0.7596,Applied ML Engineer at Freshworks; 6 verified AI/ML skill groups matched; 6.0 yrs (ideal 6–8y band) | 6.0 yrs exp
+CAND_0030348,35,0.7589,Machine Learning Engineer at BYJU'S; 6 verified AI/ML skill groups matched; partial career-narrative alignment | 4.5 yrs exp
+CAND_0054123,36,0.7584,Applied ML Engineer at Meta; 7 verified AI/ML skill groups matched; partial career-narrative alignment | 4.7 yrs exp
+CAND_0040178,37,0.7574,ML Engineer at Meesho; 6 verified AI/ML skill groups matched; partial career-narrative alignment | 5.0 yrs exp
+CAND_0064904,38,0.7556,AI Engineer at LinkedIn; 8 verified AI/ML skill groups matched; GitHub activity score 59/100 | 4.9 yrs exp
+CAND_0070398,39,0.7555,Machine Learning Engineer at Genpact AI; 7 verified AI/ML skill groups matched; 7.2 yrs (ideal 6–8y band) | 7.2 yrs exp. long notice period (120d)
+CAND_0062247,40,0.7550,AI Engineer at Google; 5 verified AI/ML skill groups matched; 7.3 yrs (ideal 6–8y band) | 7.3 yrs exp. immediately available (30d notice)
+CAND_0009691,41,0.7542,Applied ML Engineer at LinkedIn; 6 verified AI/ML skill groups matched; partial career-narrative alignment | 6.2 yrs exp. long notice period (120d)
+CAND_0090584,42,0.7535,ML Engineer at Flipkart; 8 verified AI/ML skill groups matched; 5.1 yrs (ideal 6–8y band) | 5.1 yrs exp. long notice period (120d)
+CAND_0033445,43,0.7533,ML Engineer at Vedantu; 6 verified AI/ML skill groups matched; 6.8 yrs (ideal 6–8y band) | 6.8 yrs exp. immediately available (30d notice)
+CAND_0066376,44,0.7530,Applied ML Engineer at Dream11; 5 verified AI/ML skill groups matched; partial career-narrative alignment | 5.7 yrs exp
+CAND_0011327,45,0.7513,Adjacent ML role: AI Research Engineer; 6 verified AI/ML skill groups matched; 6.3 yrs (ideal 6–8y band) | 6.3 yrs exp
+CAND_0068811,46,0.7512,Applied ML Engineer at Freshworks; 6 verified AI/ML skill groups matched; 8.0 yrs (ideal 6–8y band) | 8.0 yrs exp. immediately available (30d notice)
+CAND_0075574,47,0.7488,Machine Learning Engineer at Haptik; 6 verified AI/ML skill groups matched; 5.7 yrs (ideal 6–8y band) | 5.7 yrs exp
+CAND_0023093,48,0.7467,ML Engineer at PolicyBazaar; 8 verified AI/ML skill groups matched; 5.1 yrs (ideal 6–8y band) | 5.1 yrs exp
+CAND_0064256,49,0.7460,Junior ML Engineer at BYJU'S; 6 verified AI/ML skill groups matched; 6.4 yrs (ideal 6–8y band) | 6.4 yrs exp. immediately available (30d notice)
+CAND_0054100,50,0.7452,Junior ML Engineer at Zoho; 6 verified AI/ML skill groups matched; 6.0 yrs (ideal 6–8y band) | 6.0 yrs exp
+CAND_0075249,51,0.7449,Applied ML Engineer at Zomato; 5 verified AI/ML skill groups matched; partial career-narrative alignment | 6.2 yrs exp
+CAND_0008295,52,0.7432,Adjacent ML role: AI Research Engineer; 5 verified AI/ML skill groups matched; 6.5 yrs (ideal 6–8y band) | 6.5 yrs exp
+CAND_0064888,53,0.7426,ML Engineer at Verloop.io; 7 verified AI/ML skill groups matched; 5.8 yrs (ideal 6–8y band) | 5.8 yrs exp. immediately available (30d notice)
+CAND_0072660,54,0.7412,Machine Learning Engineer at Unacademy; 6 verified AI/ML skill groups matched; 7.1 yrs (ideal 6–8y band) | 7.1 yrs exp. immediately available (30d notice)
+CAND_0058688,55,0.7407,AI Engineer at Vedantu; 6 verified AI/ML skill groups matched; 6.7 yrs (ideal 6–8y band) | 6.7 yrs exp. immediately available (15d notice)
+CAND_0081480,56,0.7392,Adjacent ML role: Computer Vision Engineer; 6 verified AI/ML skill groups matched; partial career-narrative alignment | 5.6 yrs exp
+CAND_0018094,57,0.7385,ML Engineer at Mad Street Den; 5 verified AI/ML skill groups matched; 5.2 yrs (ideal 6–8y band) | 5.2 yrs exp
+CAND_0010685,58,0.7366,NLP Engineer at Rephrase.ai; 4 AI/ML skill groups matched; 6.7 yrs (ideal 6–8y band) | 6.7 yrs exp. immediately available (30d notice)
+CAND_0053527,59,0.7364,Junior ML Engineer at PhonePe; 5 verified AI/ML skill groups matched; 7.0 yrs (ideal 6–8y band) | 7.0 yrs exp
+CAND_0026942,60,0.7362,Junior ML Engineer at Verloop.io; 4 AI/ML skill groups matched; 6.0 yrs (ideal 6–8y band) | 6.0 yrs exp. immediately available (30d notice)
+CAND_0098217,61,0.7359,ML Engineer at Glance; 3 AI/ML skill groups matched; 6.4 yrs (ideal 6–8y band) | 6.4 yrs exp
+CAND_0045250,62,0.7355,Applied ML Engineer at Rephrase.ai; 8 verified AI/ML skill groups matched; 6.6 yrs (ideal 6–8y band) | 6.6 yrs exp. immediately available (15d notice)
+CAND_0037566,63,0.7349,Machine Learning Engineer at LinkedIn; 5 verified AI/ML skill groups matched; 6.9 yrs (ideal 6–8y band) | 6.9 yrs exp. immediately available (15d notice)
+CAND_0015582,64,0.7345,"ML Engineer at Genpact AI; 6 verified AI/ML skill groups matched; 2 nice-to-have skills (MLOps, cloud, data-eng) | 4.4 yrs exp. long notice period (120d)"
+CAND_0074225,65,0.7342,Machine Learning Engineer at Unacademy; 6 verified AI/ML skill groups matched; GitHub activity score 54/100 | 4.3 yrs exp. long notice period (120d)
+CAND_0015578,66,0.7339,AI Engineer at Zoho; 8 verified AI/ML skill groups matched; 5.4 yrs (ideal 6–8y band) | 5.4 yrs exp
+CAND_0074735,67,0.7333,Applied ML Engineer at Rephrase.ai; 5 verified AI/ML skill groups matched; 5.5 yrs (ideal 6–8y band) | 5.5 yrs exp
+CAND_0015057,68,0.7323,"ML Engineer at Meesho; 7 verified AI/ML skill groups matched; located in Pune, Maharashtra | 4.6 yrs exp"
+CAND_0076163,69,0.7298,NLP Engineer at Ola; 6 verified AI/ML skill groups matched; 6.9 yrs (ideal 6–8y band) | 6.9 yrs exp
+CAND_0052335,70,0.7287,Applied ML Engineer at Aganitha; 5 verified AI/ML skill groups matched; 6.4 yrs (ideal 6–8y band) | 6.4 yrs exp
+CAND_0094482,71,0.7284,Junior ML Engineer at TCS; 5 verified AI/ML skill groups matched; 6.4 yrs (ideal 6–8y band) | 6.4 yrs exp
+CAND_0004402,72,0.7282,Adjacent ML role: AI Research Engineer; 7 verified AI/ML skill groups matched; 6.0 yrs (ideal 6–8y band) | 6.0 yrs exp
+CAND_0090155,73,0.7279,ML Engineer at Swiggy; 4 AI/ML skill groups matched; 5.8 yrs (ideal 6–8y band) | 5.8 yrs exp
+CAND_0038949,74,0.7277,ML Engineer at CRED; 6 verified AI/ML skill groups matched; 6.4 yrs (ideal 6–8y band) | 6.4 yrs exp. long notice period (120d)
+CAND_0025640,75,0.7263,Adjacent ML role: AI Research Engineer; 7 verified AI/ML skill groups matched; 5.6 yrs (ideal 6–8y band) | 5.6 yrs exp. immediately available (30d notice)
+CAND_0058575,76,0.7261,AI Engineer at Krutrim; 5 verified AI/ML skill groups matched; 5.8 yrs (ideal 6–8y band) | 5.8 yrs exp
+CAND_0007596,77,0.7260,Junior ML Engineer at Flipkart; 6 verified AI/ML skill groups matched; recruiter response rate 86% | 4.4 yrs exp
+CAND_0097176,78,0.7234,ML Engineer at TCS; 3 AI/ML skill groups matched; 5.9 yrs (ideal 6–8y band) | 5.9 yrs exp. immediately available (30d notice)
+CAND_0099806,79,0.7234,AI Engineer at Mad Street Den; 6 verified AI/ML skill groups matched; GitHub activity score 87/100 | 4.6 yrs exp. immediately available (30d notice)
+CAND_0021410,80,0.7232,"Junior ML Engineer at Krutrim; 6 verified AI/ML skill groups matched; 2 nice-to-have skills (MLOps, cloud, data-eng) | 4.0 yrs exp"
+CAND_0024990,81,0.7228,Junior ML Engineer at Zoho; 5 verified AI/ML skill groups matched; 5.2 yrs (ideal 6–8y band) | 5.2 yrs exp
+CAND_0068932,82,0.7224,ML Engineer at Krutrim; 5 verified AI/ML skill groups matched; 5.2 yrs (ideal 6–8y band) | 5.2 yrs exp. immediately available (30d notice)
+CAND_0004972,83,0.7219,ML Engineer at Glance; 6 verified AI/ML skill groups matched; 6.0 yrs (ideal 6–8y band) | 6.0 yrs exp
+CAND_0010257,84,0.7218,Adjacent ML role: Senior Data Scientist; 4 AI/ML skill groups matched; 6.5 yrs (ideal 6–8y band) | 6.5 yrs exp. long notice period (120d)
+CAND_0069386,85,0.7212,ML Engineer at HCL; 6 verified AI/ML skill groups matched | 3.5 yrs exp
+CAND_0001819,86,0.7197,ML Engineer at Genpact AI; 8 verified AI/ML skill groups matched; GitHub activity score 72/100 | 4.4 yrs exp
+CAND_0043860,87,0.7195,Junior ML Engineer at Aganitha; 4 AI/ML skill groups matched; 6.1 yrs (ideal 6–8y band) | 6.1 yrs exp. immediately available (30d notice)
+CAND_0040887,88,0.7192,Machine Learning Engineer at Netflix; 5 verified AI/ML skill groups matched; GitHub activity score 34/100 | 4.7 yrs exp. immediately available (15d notice)
+CAND_0061257,89,0.7179,Staff Machine Learning Engineer at LinkedIn; 3 AI/ML skill groups matched; 8.0 yrs (ideal 6–8y band) | 8.0 yrs exp. immediately available (30d notice)
+CAND_0003791,90,0.7173,ML Engineer at Meesho; 5 verified AI/ML skill groups matched; 6.6 yrs (ideal 6–8y band) | 6.6 yrs exp
+CAND_0042029,91,0.7166,Adjacent ML role: Senior Data Scientist; 7 verified AI/ML skill groups matched; 6.5 yrs (ideal 6–8y band) | 6.5 yrs exp
+CAND_0006557,92,0.7163,NLP Engineer at Paytm; 6 verified AI/ML skill groups matched; 7.9 yrs (ideal 6–8y band) | 7.9 yrs exp. long notice period (120d)
+CAND_0061550,93,0.7157,ML Engineer at Infosys; 6 verified AI/ML skill groups matched; 5.3 yrs (ideal 6–8y band) | 5.3 yrs exp
+CAND_0019288,94,0.7156,Adjacent ML role: AI Research Engineer; 5 verified AI/ML skill groups matched; partial career-narrative alignment | 5.7 yrs exp. immediately available (30d notice)
+CAND_0033179,95,0.7153,Adjacent ML role: AI Research Engineer; 7 verified AI/ML skill groups matched; 6.9 yrs (ideal 6–8y band) | 6.9 yrs exp. immediately available (30d notice)
+CAND_0078785,96,0.7142,Adjacent ML role: AI Research Engineer; 6 verified AI/ML skill groups matched; 6.3 yrs (ideal 6–8y band) | 6.3 yrs exp. long notice period (120d)
+CAND_0066690,97,0.7138,ML Engineer at Freshworks; 6 verified AI/ML skill groups matched; GitHub activity score 38/100 | 4.8 yrs exp. immediately available (30d notice)
+CAND_0041016,98,0.7123,Junior ML Engineer at Zomato; 4 AI/ML skill groups matched; 5.2 yrs (ideal 6–8y band) | 5.2 yrs exp
+CAND_0098288,99,0.7123,Junior ML Engineer at Vedantu; 6 verified AI/ML skill groups matched; 6.7 yrs (ideal 6–8y band) | 6.7 yrs exp
+CAND_0012840,100,0.7121,Junior ML Engineer at Nykaa; 5 verified AI/ML skill groups matched; recruiter response rate 90% | 3.7 yrs exp
